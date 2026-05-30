@@ -2,12 +2,13 @@ import discord
 from discord.ext import commands
 from discord import app_commands
 import asyncio
+import os
 from datetime import datetime
 
 # ──────────────────────────────────────────
 #  НАСТРОЙКИ — замени под свой сервер
 # ──────────────────────────────────────────
-BOT_TOKEN = "ВАШ_ТОКЕН_БОТА"          # токен бота из Discord Developer Portal
+BOT_TOKEN = os.environ["MTUxMDI1Njg5OTQ0OTI5MDk2NQ.GnGoWo.EPXPM4qjNJ4H2e528ZnaEwLEpERMKIiKT4UC6s"]    # токен берётся из переменной окружения Railway
 MAX_SLOTS = 20                          # максимальное количество участников
 # ──────────────────────────────────────────
 
